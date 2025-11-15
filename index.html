@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>個人資料網站</title>
+
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ============================ HEADER =============================== -->
+    <header>
+        <h1 class="site-title">WELCOME</h1>
+        <nav class="main-nav">
+            <a href="#about">關於我</a>
+            <a href="#skills">技能</a>
+            <a href="#education">經歷</a>
+        </nav>
+    </header>
+    <div class="floating-icons">
+       <span>★</span>
+       <span>♡</span>
+       <span>✦</span>
+       <span>•</span>
+       <span>✧</span>
+    </div>
+    <!-- ============================ ABOUT ================================ -->
+    <section id="about">
+        <h1 class="about-title">關於我</h1>
+
+        <div class="content-card">
+            <div class="about-inner">
+
+                
+                <aside class="photo-box" style="background-image:url('image/03.jpg')"></aside>
+
+                
+                <article class="intro-box">
+                    <h3>嗨，我是李育婕！</h3>
+                    <h5>#活在當下</h5>
+                    目前就讀於中原大學資訊管理系，對資訊和心理相關的事都很感興趣。
+                    平時喜歡看電影、攝影和嘗試新事物，期待未來能將喜歡的事情結合應用。
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================= SKILLS ============================== -->
+    <section id="skills">
+        <h1>我的技能</h1>
+
+        <div class="content-card">
+            <div class="skill-container">
+
+               
+                <div class="skill" data-percent="80"><span>0%</span></div>
+                <div class="skill-label">Python</div>
+
+                
+                <div class="skill" data-percent="75"><span>0%</span></div>
+                <div class="skill-label">Java</div>
+
+               
+                <div class="skill" data-percent="75"><span>0%</span></div>
+                <div class="skill-label">HTML</div>
+
+                
+                <div class="skill" data-percent="75"><span>0%</span></div>
+                <div class="skill-label">CSS</div>
+
+            </div>
+        </div>
+
+           <div class="content-card">
+              <div class="skill-container">
+
+                    
+                    <div class="skill" data-percent="93"><span>0%</span></div>
+                    <div class="skill-label">企業概論</div>
+
+                    
+                    <div class="skill" data-percent="81"><span>0%</span></div>
+                    <div class="skill-label">資訊科技導論</div>
+
+                   
+                    <div class="skill" data-percent="88"><span>0%</span></div>
+                    <div class="skill-label">管理學</div>
+
+                    
+                    <div class="skill" data-percent="92"><span>0%</span></div>
+                    <div class="skill-label">企業資料通訊</div>
+
+                </div>
+            </div>
+    </section>
+
+    <!-- ============================ EDUCATION ============================ -->
+   <section id="education">
+    <h1>學校經歷</h1>
+
+    <div class="content-card">
+        <div class="edu-wrapper">
+
+            
+            <div class="edu-carousel" id="eduCarousel">
+
+                <article class="edu-card">
+                    <div class="edu-img-box">
+                        <img src="image/01.jpg" alt="管理學服務學習">
+                    </div>
+                    <div class="edu-text">
+                        <p>志工服務：跟著小組成員一起規劃行程，去龜山親子館陪伴小朋友們，過程中非常開心，不僅幫助了當地社區，也學到了一些照顧小朋友的知識</p>
+                    </div>
+                </article>
+
+                <article class="edu-card">
+                    <div class="edu-img-box">
+                        <img src="image/04.jpg" alt="企業概論">
+                    </div>
+                    <div class="edu-text">
+                        <p>專案策劃：再企業概論的課上共同創立一個創意行銷團隊，行銷桃園旅遊一日遊活動，我們一起策劃了行程和路線、網路行銷、報告，從中增強了很多能力，也學習到很多相關知識</p>
+                    </div>
+                </article>
+
+                <article class="edu-card">
+                    <div class="edu-img-box">
+                        <img src="image/05.jpg" alt="SDGs">
+                    </div>
+                    <div class="edu-text">
+                        <p>SDGs：跟小組成員一起研究和收集SDGs的資料，共同上台用英文介紹全球暖化，過程中很緊張，一邊要控制講話的速度，一邊要小心不忘詞</p>
+                    </div>
+                </article>
+
+                <article class="edu-card">
+                    <div class="edu-img-box">
+                        <img src="image/06.jpg" alt="通識活動">
+                    </div>
+                    <div class="edu-text">
+                        <p>通識活動：參與了學校舉辦的通識活動，演出特別精彩，每次看都覺得超級有趣，可以放鬆一整天的疲憊</p>
+                    </div>
+                </article>
+
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <!-- =============================== FOOTER =========================== -->
+    <footer>
+        <p>
+            <a href="mailto:yujie.950222@gmail.com">Email</a> ｜ 
+            <a href="https://www.instagram.com/yu_jie.0222?igsh=aTF1Y3Vhcm5lcXhi" target="_blank">Instagram</a> ｜ 
+            @2025 李育婕｜ 版權所有
+        </p>
+    </footer>
+
+
+    <!-- ============================== SCRIPT ============================ -->
+   <script>
+    
+    const skills = document.querySelectorAll(".skill");
+
+   
+    function loopSkill(skill) {
+        const percent = parseInt(skill.getAttribute("data-percent"), 10);
+        const span = skill.querySelector("span");
+
+        function animateOnce() {
+            let current = 0;
+
+            function update() {
+                if (current <= percent) {
+                    skill.style.background =
+                        `conic-gradient(gray ${current}%, #e0e0e0 0%)`;
+                    span.textContent = `${current}%`;
+                    current++;
+                    requestAnimationFrame(update);
+                } else {
+                    
+                    setTimeout(animateOnce, 5000);
+                }
+            }
+
+            update();
+        }
+
+        animateOnce();
+    }
+
+   
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                loopSkill(entry.target);   
+                observer.unobserve(entry.target); 
+            }
+        });
+    }, { threshold: 0.6 });
+
+    skills.forEach(skill => observer.observe(skill));
+</script>
+
+
+
+</body>
+</html>
+
+
